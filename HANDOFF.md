@@ -3,7 +3,7 @@
 - **Shared rules version:** v1.21
 - Inventory: 2026-12-27 (new repository)
 - **Project language:** English (default for new projects)
-- **Publishing:** pushes to `main` are tested, and the test page is published with GitHub Pages at https://badbagel47.github.io/input-kit/ once Pages is on. Games are not affected by a push: each has its own copy of a fixed version
+- **Publishing:** pushes to `main` are tested, and the test page is published with GitHub Pages at https://badbagel47.github.io/input-kit/. Games are not affected by a push: each has its own copy of a fixed version
 
 ## Current state (2026-12-27)
 
@@ -42,6 +42,5 @@
 
 - Pointer file for Claude Code (CLAUDE.md): done 2026-12-27.
 - Go-ahead reminder (.claude/settings.json, from agent-rules templates): done 2026-12-27.
-- Make the repository public: pending. It was created private, since the agent can only create private ones.
-- Turn on GitHub Pages: pending, possible once the repository is public.
-- CodeQL: pending, once the repository is public. According to trythis-infra, Dependabot alerts and secret scanning are on for the whole account; not checked here. The project has no dependencies.
+- Public repository and GitHub Pages: done by the owner 2026-12-27.
+- CodeQL: pending, to be turned on by the owner. According to trythis-infra, Dependabot alerts and secret scanning are on for the whole account; not checked here. The project has no dependencies.
