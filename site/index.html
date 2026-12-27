@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17324a">
+<meta name="description" content="See what your game controller sends to the browser.">
+<title>input-kit: try your controller</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2317324a'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23ffb238'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<header>
+  <h1>input-kit</h1>
+  <p id="status" role="status">Press a button on a controller.</p>
+  <p id="odd" hidden></p>
+</header>
+<main>
+  <section id="players" aria-label="Players"></section>
+  <section class="panel" id="settings" aria-label="Settings">
+    <label>Button names
+      <select id="style"><option value="auto">Same as the controller</option><option value="xbox">Xbox</option><option value="playstation">PlayStation</option></select>
+    </label>
+    <div><button id="copy" type="button">Copy report</button><span id="copied" role="status"></span></div>
+    <details><summary>Keyboard</summary><table id="keys"><thead><tr><th>Button</th><th>Player 1</th><th>Player 2</th></tr></thead><tbody></tbody></table></details>
+  </section>
+  <section class="panel" id="touch" aria-label="Buttons on the screen">
+    <label>Screen buttons for
+      <select id="who"><option value="1">Player 1</option><option value="2">Player 2</option><option value="3">Player 3</option><option value="4">Player 4</option></select>
+    </label>
+    <div id="pads"><div id="dpad" role="img" aria-label="Direction pad"><i></i><i></i></div><div id="face"></div></div>
+  </section>
+</main>
+<script type="module" src="page.js"></script>
+</html>

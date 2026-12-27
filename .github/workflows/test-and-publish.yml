@@ -1,0 +1,40 @@
+# Every push is tested; main is then published as the test page on GitHub Pages,
+# once Pages is turned on for the repository.
+name: Test and publish
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+      - run: npm install --no-save --no-package-lock playwright@1.64.1
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: for b in chromium firefox webkit; do BROWSER=$b npm run test:browser; done
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  publish:
+    if: github.ref == 'refs/heads/main' && github.event.repository.has_pages
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
