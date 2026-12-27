@@ -15,7 +15,6 @@
 
 - [README.md](README.md): how a game uses the kit.
 - [CHANGELOG.md](CHANGELOG.md): the versions.
-- The plan and the comparison of Critical, Bricks and 1st (the owner's private document): https://claude.ai/artifact/UjPUi1oG2ChkWgJHPZnq2W
 
 ## Way of working
 
@@ -34,6 +33,10 @@
 - **First game (2026-12-27, owner):** 1st. Critical and Bricks later, one at a time.
 - **Public repository (2026-12-27, owner):** like network-kit.
 - **Button names (2026-12-27, owner):** Xbox and PlayStation, and the player can choose. Nintendo waits.
+
+## Limitations
+
+- 2026-12-27: the agent cannot push tags here (refused by its environment). A version is found by the commit that adds it to CHANGELOG.md; 0.1.0 is the first commit.
 
 ## One-time actions
 
