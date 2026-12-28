@@ -8,7 +8,7 @@
 ## Current state (2026-12-27)
 
 - Version 0.1.0 is built: up to four controllers, keyboard for several players, sticks, screen buttons and button names. See [README.md](README.md).
-- No game uses it yet. The first will be 1st, after its new game view.
+- 1st uses it since 2026-12-28 (its F-029), version 0.1.0, for controllers only. Not tried with a real controller yet (F-002).
 - Tested with made-up controllers only, never with a real one.
 
 ## Documents
@@ -25,7 +25,7 @@
 ## Next steps
 
 1. The owner tries a real controller on the test page.
-2. 1st takes in the kit (done in that repository, not at the same time as online play).
+2. When a real controller has been tried: fix what is found here, and copy the new version into 1st.
 
 ## Decisions
 
